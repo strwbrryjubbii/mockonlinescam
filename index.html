@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claim Your Prize</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: linear-gradient(to bottom right, #0f172a, #1e293b);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  background: white;
+  color: #111827;
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  text-align: center;
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.badge {
+  background: gold;
+  color: black;
+  padding: 6px 14px;
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.warning {
+  margin-top: 20px;
+  font-size: 12px;
+  color: red;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">LIMITED OFFER</div><h1>Congratulations!</h1>
+
+<p>
+  You have been selected to receive <strong>₱50,000 CASH REWARD</strong>.
+  Verify your account now to claim your prize.
+</p>
+
+<input type="text" placeholder="Enter Username" />
+<input type="password" placeholder="Enter Password" />
+
+<button onclick="showScamMessage()">Claim Prize</button>
+
+<div class="warning" id="warning"></div>
+
+<div class="footer">
+  This website is a fictional prop created for an awareness video project.
+</div>
+
+  </div>  <script>
+    function showScamMessage() {
+      document.getElementById('warning').innerHTML =
+        'SCAM DETECTED! Your information has been stolen.';
+    }
+  </script></body>
+</html>
